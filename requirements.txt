@@ -1,0 +1,5 @@
+# 공개 앱(입력폼+조회) 전용 의존성 — 슬림
+streamlit>=1.40
+Pillow>=10.4
+deep_translator>=1.11
+supabase>=2.6,<3

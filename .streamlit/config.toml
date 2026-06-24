@@ -1,0 +1,8 @@
+# Nocturnal Heritage — 기본 테마 (Streamlit이 자동으로 읽음)
+# 세부 컴포넌트 스타일·폰트는 theme.py(apply_theme)가 추가로 입힌다.
+[theme]
+base = "dark"
+primaryColor = "#E31837"            # 시그니처 레드 (주요 버튼/포인트)
+backgroundColor = "#001229"         # 가장 깊은 네이비 (Level 0)
+secondaryBackgroundColor = "#001B3D" # 카드/사이드바 네이비 (Level 1)
+textColor = "#E1E3E4"               # 오프화이트 (눈부심 방지)
